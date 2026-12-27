@@ -1,0 +1,76 @@
+{
+  "ts": "2026-12-25T09:46:46.117Z",
+  "failures": 0,
+  "rounds": [
+    {
+      "round": 1,
+      "total": 29,
+      "passed": 29,
+      "failed": [],
+      "sample": "我是人工智能2501班班主任，看全部课表"
+    },
+    {
+      "round": 2,
+      "total": 27,
+      "passed": 27,
+      "failed": [],
+      "sample": "从南院北门到1号楼102怎么走"
+    },
+    {
+      "round": 3,
+      "total": 29,
+      "passed": 29,
+      "failed": [],
+      "sample": "我是大数据2501班班主任，看全部课表"
+    },
+    {
+      "round": 4,
+      "total": 27,
+      "passed": 27,
+      "failed": [],
+      "sample": "从南院北门到1号楼205怎么走"
+    },
+    {
+      "round": 5,
+      "total": 29,
+      "passed": 29,
+      "failed": [],
+      "sample": "我是人工智能2501班班主任，看全部课表"
+    },
+    {
+      "round": 6,
+      "total": 27,
+      "passed": 27,
+      "failed": [],
+      "sample": "从南院北门到2号楼201怎么走"
+    },
+    {
+      "round": 7,
+      "total": 29,
+      "passed": 29,
+      "failed": [],
+      "sample": "我是大数据2501班班主任，看全部课表"
+    },
+    {
+      "round": 8,
+      "total": 27,
+      "passed": 27,
+      "failed": [],
+      "sample": "从南院北门到实训楼203怎么走"
+    },
+    {
+      "round": 9,
+      "total": 29,
+      "passed": 29,
+      "failed": [],
+      "sample": "我是人工智能2501班班主任，看全部课表"
+    },
+    {
+      "round": 10,
+      "total": 27,
+      "passed": 27,
+      "failed": [],
+      "sample": "从南院北门到实训楼306怎么走"
+    }
+  ]
+}
