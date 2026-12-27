@@ -21,10 +21,10 @@ jobs:
       - name: Download built site files
         run: |
           set -e
-          curl -L --fail --retry 3 --max-time 120 -o index.html "https://aka.doubaocdn.com/s/8wQJuP489f"
-          curl -L --fail --retry 3 --max-time 120 -o "校园助手-智能体提示词.md" "https://aka.doubaocdn.com/s/UU2OG7e2Ug"
-          curl -L --fail --retry 3 --max-time 120 -o "校园助手-日常问答库.csv" "https://aka.doubaocdn.com/s/mejHxVCPXt"
-          curl -L --fail --retry 3 --max-time 120 -o workflow10-report.json "https://aka.doubaocdn.com/s/wFm1maLRyP"
+          curl -L --fail --retry 3 --max-time 120 -o index.html "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LrwEbUJsUoWs9JxPnnPceFUBn9d"
+          curl -L --fail --retry 3 --max-time 120 -o "校园助手-智能体提示词.md" "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SWf6bAvwioTxRtx2jc0cVnutn3O"
+          curl -L --fail --retry 3 --max-time 120 -o "校园助手-日常问答库.csv" "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gie8bqBJao4sqExylOrc3p9Pnad"
+          curl -L --fail --retry 3 --max-time 120 -o workflow10-report.json "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QigKbIpnaoz0pHxL1jEc6Qi9nRd"
           test -s index.html
           grep -q "校园助手" index.html
           ls -lh
