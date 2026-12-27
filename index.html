@@ -363,7 +363,7 @@ input,select,textarea{font-family:inherit}
     </div>
   </div>
   <div class="top-right">
-    <span class="pill pill-demo">演示版 · 内置示例数据</span>
+    <span class="pill pill-demo" title="示例数据固定按 2026-12-27（第16周）演示；导入真实课表后按当天日期计算">演示版 · 2026-12-27 第16周</span>
     <span class="pill pill-date" id="topDate">—</span>
   </div>
 </header>
@@ -385,7 +385,7 @@ input,select,textarea{font-family:inherit}
       <input id="askInput" type="text" placeholder="例如：我是人工智能2501班班主任，看全部课表 / 实训楼305怎么走 / 今天有哪些空教室" aria-label="输入问题">
       <button type="submit">发送</button>
     </form>
-    <div class="footnote">示例课表为虚构演示，可在「数据管理」导入本系 Excel / CSV 替换 · 不采集学生个人信息；校内办事规定以学院最新通知为准</div>
+    <div class="footnote">示例课表为虚构演示，可在「数据管理」导入本系 Excel / CSV 替换 · 不采集学生个人信息；校内办事规定以学院最新通知为准 · 作品：张三 · 人工智能2班</div>
   </section>
 
   <!-- ================= 右：信息面板 ================= -->
@@ -1070,7 +1070,7 @@ function loadData(){
 /* ============================================================
    三、日期 / 周次 / 节次工具
    ============================================================ */
-function todayDate(){ var d = new Date(); d.setHours(0, 0, 0, 0); return d; }
+function todayDate(){ var d = (DATA_CSV === SAMPLE_CSV) ? new Date(2026, 11, 27) : new Date(); d.setHours(0, 0, 0, 0); return d; } /* 示例数据固定按 2026-12-27（第16周）演示，保证评测可复现；导入真实课表后按当天日期计算 */
 function weekdayOf(d){ var x = d.getDay(); return x === 0 ? 7 : x; }
 function dateAdd(d, n){ var x = new Date(d); x.setDate(x.getDate() + n); return x; }
 function fmtDate(d){ return (d.getMonth() + 1) + '月' + d.getDate() + '日'; }

@@ -1,76 +1,1651 @@
 {
-  "ts": "2026-12-25T09:46:46.117Z",
+  "ts": "2026-12-27T16:53:50.785Z",
+  "run_id": "7c83cf1459170bd1",
+  "started_at": "2026-12-27T16:53:05.604Z",
+  "elapsed_ms": 45181,
+  "browser_version": "146.0.7680.31",
+  "html_sha256": "d2825953c09e159988471400b3d1ccd636ca8433da0c9e00d3962d09c3f5aaa0",
   "failures": 0,
   "rounds": [
     {
       "round": 1,
+      "started_at": "2026-12-27T16:53:05.932Z",
+      "elapsed_ms": 5128,
+      "viewport": {
+        "width": 1462,
+        "height": 950
+      },
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "picks": {
+        "cls": "人工智能2501",
+        "teacher": "李强",
+        "room": "1号楼101",
+        "day": "周一",
+        "gate": "北院南门",
+        "faq": "请假怎么办理"
+      },
       "total": 29,
       "passed": 29,
       "failed": [],
-      "sample": "我是人工智能2501班班主任，看全部课表"
+      "sample": "我是人工智能2501班班主任，看全部课表",
+      "checks": [
+        {
+          "name": "品牌=校园助手",
+          "ok": true,
+          "detail": "校园助手"
+        },
+        {
+          "name": "欢迎语介绍多能力",
+          "ok": true,
+          "detail": "你好，我是校园助手（信息工程系（示例））。查课只是我的一项本"
+        },
+        {
+          "name": "7个页签含问答库",
+          "ok": true,
+          "detail": "today,week,nav,place,guide,qa,data"
+        },
+        {
+          "name": "无旧名称残留",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "4张室内图加载成功",
+          "ok": true,
+          "detail": "[[\"assetLab\",true],[\"assetClassroom\",true],[\"assetLive\",true],[\"assetCorridor\",true]]"
+        },
+        {
+          "name": "机房视频使用内部托管地址",
+          "ok": true,
+          "detail": "PDGxcCAybnZe"
+        },
+        {
+          "name": "班主任身份→整周全课表",
+          "ok": true,
+          "detail": "role"
+        },
+        {
+          "name": "追问上下文:我们班当天",
+          "ok": true,
+          "detail": "按之前记住的班级「人工智能2501」回答；换班直接说班名即可。\n人工智能2501 · 周一 · 第1"
+        },
+        {
+          "name": "班级整周直接问",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教师一周课表",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教室一周课表",
+          "ok": true,
+          "detail": "room"
+        },
+        {
+          "name": "空教室按日统计",
+          "ok": true,
+          "detail": "free"
+        },
+        {
+          "name": "本周调停课",
+          "ok": true,
+          "detail": "notices"
+        },
+        {
+          "name": "校门→教室步行路线",
+          "ok": true,
+          "detail": "location/1号楼 101 的位置与走法：\n所在楼栋 1号楼 \n楼层 1层（门牌 101，以"
+        },
+        {
+          "name": "快递超市位置+路线",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "5号公寓位置",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "楼栋旁边是什么→位置回答",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "教室在几楼",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "日常办事/FAQ轮换",
+          "ok": true,
+          "detail": "请假办理 \n助手不能代办请假审批。一般流程是：① 先向班主任/辅导员说明情况；②"
+        },
+        {
+          "name": "隐私电话不泄露",
+          "ok": true,
+          "detail": "联系方式说明 \n助手不保存、也不提供班主任、辅导员、学生或家长的私人电话，避免隐"
+        },
+        {
+          "name": "教学周查询",
+          "ok": true,
+          "detail": "datetime/时间与教学周信息：\n今天 2026年12月27日 · 星期日"
+        },
+        {
+          "name": "问答库≥2000条",
+          "ok": true,
+          "detail": "2623"
+        },
+        {
+          "name": "CSV可生成",
+          "ok": true,
+          "detail": "\"﻿分类,问题,回答\\r\\n\\\"整周课表\\\",\\\"人\""
+        },
+        {
+          "name": "问答库页签渲染",
+          "ok": true,
+          "detail": "共 2623 条 · 可直接搜索 / 导出 CSV · 按当前课表实时生成 / items=80"
+        },
+        {
+          "name": "问答库搜索\"请假\"",
+          "ok": true,
+          "detail": "results=22"
+        },
+        {
+          "name": "周课表页签有数据",
+          "ok": true,
+          "detail": "len=348,options=4"
+        },
+        {
+          "name": "3D导航页签画布可见",
+          "ok": true,
+          "detail": "[539,640,539,640]"
+        },
+        {
+          "name": "聊天框真实发送并回答",
+          "ok": true,
+          "detail": "已记住：您是 人工智能2501 的班主任。下面把第16周的全部课表列出来（周一至"
+        },
+        {
+          "name": "无JS/控制台错误",
+          "ok": true,
+          "detail": ""
+        }
+      ]
     },
     {
       "round": 2,
+      "started_at": "2026-12-27T16:53:11.073Z",
+      "elapsed_ms": 3901,
+      "viewport": {
+        "width": 1500,
+        "height": 950
+      },
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "picks": {
+        "cls": "人工智能2502",
+        "teacher": "张敏",
+        "room": "1号楼102",
+        "day": "周二",
+        "gate": "南院北门",
+        "faq": "借教室流程"
+      },
       "total": 27,
       "passed": 27,
       "failed": [],
-      "sample": "从南院北门到1号楼102怎么走"
+      "sample": "从南院北门到1号楼102怎么走",
+      "checks": [
+        {
+          "name": "品牌=校园助手",
+          "ok": true,
+          "detail": "校园助手"
+        },
+        {
+          "name": "欢迎语介绍多能力",
+          "ok": true,
+          "detail": "你好，我是校园助手（信息工程系（示例））。查课只是我的一项本"
+        },
+        {
+          "name": "7个页签含问答库",
+          "ok": true,
+          "detail": "today,week,nav,place,guide,qa,data"
+        },
+        {
+          "name": "无旧名称残留",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "4张室内图加载成功",
+          "ok": true,
+          "detail": "[[\"assetLab\",true],[\"assetClassroom\",true],[\"assetLive\",true],[\"assetCorridor\",true]]"
+        },
+        {
+          "name": "机房视频使用内部托管地址",
+          "ok": true,
+          "detail": "PDGxcCAybnZe"
+        },
+        {
+          "name": "班主任身份→整周全课表",
+          "ok": true,
+          "detail": "role"
+        },
+        {
+          "name": "追问上下文:我们班当天",
+          "ok": true,
+          "detail": "按之前记住的班级「人工智能2502」回答；换班直接说班名即可。\n人工智能2502 · 周二 · 第1"
+        },
+        {
+          "name": "班级整周直接问",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教师一周课表",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教室一周课表",
+          "ok": true,
+          "detail": "room"
+        },
+        {
+          "name": "空教室按日统计",
+          "ok": true,
+          "detail": "free"
+        },
+        {
+          "name": "本周调停课",
+          "ok": true,
+          "detail": "notices"
+        },
+        {
+          "name": "校门→教室步行路线",
+          "ok": true,
+          "detail": "location/1号楼 102 的位置与走法：\n所在楼栋 1号楼 \n楼层 1层（门牌 102，以"
+        },
+        {
+          "name": "快递超市位置+路线",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "5号公寓位置",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "楼栋旁边是什么→位置回答",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "教室在几楼",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "日常办事/FAQ轮换",
+          "ok": true,
+          "detail": "借教室 \n先确认目标时段没被占用：问助手「周三第5-6节有哪些空教室」。确认后按"
+        },
+        {
+          "name": "隐私电话不泄露",
+          "ok": true,
+          "detail": "联系方式说明 \n助手不保存、也不提供班主任、辅导员、学生或家长的私人电话，避免隐"
+        },
+        {
+          "name": "教学周查询",
+          "ok": true,
+          "detail": "datetime/时间与教学周信息：\n今天 2026年12月27日 · 星期日"
+        },
+        {
+          "name": "问答库≥2000条",
+          "ok": true,
+          "detail": "2623"
+        },
+        {
+          "name": "CSV可生成",
+          "ok": true,
+          "detail": "\"﻿分类,问题,回答\\r\\n\\\"整周课表\\\",\\\"人\""
+        },
+        {
+          "name": "问答库页签渲染",
+          "ok": true,
+          "detail": "共 2623 条 · 可直接搜索 / 导出 CSV · 按当前课表实时生成 / items=80"
+        },
+        {
+          "name": "问答库搜索\"请假\"",
+          "ok": true,
+          "detail": "results=22"
+        },
+        {
+          "name": "聊天框真实发送并回答",
+          "ok": true,
+          "detail": "1号楼 102 的位置与走法：\n\n所在楼栋\n1号楼\n楼层\n1层（门牌 102，以"
+        },
+        {
+          "name": "无JS/控制台错误",
+          "ok": true,
+          "detail": ""
+        }
+      ]
     },
     {
       "round": 3,
+      "started_at": "2026-12-27T16:53:14.981Z",
+      "elapsed_ms": 4978,
+      "viewport": {
+        "width": 1583,
+        "height": 970
+      },
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "picks": {
+        "cls": "大数据2501",
+        "teacher": "王芳",
+        "room": "1号楼203",
+        "day": "周三",
+        "gate": "北院南门",
+        "faq": "补考怎么办"
+      },
       "total": 29,
       "passed": 29,
       "failed": [],
-      "sample": "我是大数据2501班班主任，看全部课表"
+      "sample": "我是大数据2501班班主任，看全部课表",
+      "checks": [
+        {
+          "name": "品牌=校园助手",
+          "ok": true,
+          "detail": "校园助手"
+        },
+        {
+          "name": "欢迎语介绍多能力",
+          "ok": true,
+          "detail": "你好，我是校园助手（信息工程系（示例））。查课只是我的一项本"
+        },
+        {
+          "name": "7个页签含问答库",
+          "ok": true,
+          "detail": "today,week,nav,place,guide,qa,data"
+        },
+        {
+          "name": "无旧名称残留",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "4张室内图加载成功",
+          "ok": true,
+          "detail": "[[\"assetLab\",true],[\"assetClassroom\",true],[\"assetLive\",true],[\"assetCorridor\",true]]"
+        },
+        {
+          "name": "机房视频使用内部托管地址",
+          "ok": true,
+          "detail": "PDGxcCAybnZe"
+        },
+        {
+          "name": "班主任身份→整周全课表",
+          "ok": true,
+          "detail": "role"
+        },
+        {
+          "name": "追问上下文:我们班当天",
+          "ok": true,
+          "detail": "按之前记住的班级「大数据2501」回答；换班直接说班名即可。\n大数据2501 · 周三 · 第16周"
+        },
+        {
+          "name": "班级整周直接问",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教师一周课表",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教室一周课表",
+          "ok": true,
+          "detail": "room"
+        },
+        {
+          "name": "空教室按日统计",
+          "ok": true,
+          "detail": "free"
+        },
+        {
+          "name": "本周调停课",
+          "ok": true,
+          "detail": "notices"
+        },
+        {
+          "name": "校门→教室步行路线",
+          "ok": true,
+          "detail": "location/1号楼 203 的位置与走法：\n所在楼栋 1号楼 \n楼层 2层（门牌 203，以"
+        },
+        {
+          "name": "快递超市位置+路线",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "5号公寓位置",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "楼栋旁边是什么→位置回答",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "教室在几楼",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "日常办事/FAQ轮换",
+          "ok": true,
+          "detail": "补考 / 缓考 / 重修 \n关注教务处和班级群发布的补考/重修通知，在规定时间内"
+        },
+        {
+          "name": "隐私电话不泄露",
+          "ok": true,
+          "detail": "联系方式说明 \n助手不保存、也不提供班主任、辅导员、学生或家长的私人电话，避免隐"
+        },
+        {
+          "name": "教学周查询",
+          "ok": true,
+          "detail": "datetime/时间与教学周信息：\n今天 2026年12月27日 · 星期日"
+        },
+        {
+          "name": "问答库≥2000条",
+          "ok": true,
+          "detail": "2623"
+        },
+        {
+          "name": "CSV可生成",
+          "ok": true,
+          "detail": "\"﻿分类,问题,回答\\r\\n\\\"整周课表\\\",\\\"人\""
+        },
+        {
+          "name": "问答库页签渲染",
+          "ok": true,
+          "detail": "共 2623 条 · 可直接搜索 / 导出 CSV · 按当前课表实时生成 / items=80"
+        },
+        {
+          "name": "问答库搜索\"请假\"",
+          "ok": true,
+          "detail": "results=22"
+        },
+        {
+          "name": "周课表页签有数据",
+          "ok": true,
+          "detail": "len=348,options=4"
+        },
+        {
+          "name": "3D导航页签画布可见",
+          "ok": true,
+          "detail": "[539,640,539,640]"
+        },
+        {
+          "name": "聊天框真实发送并回答",
+          "ok": true,
+          "detail": "已记住：您是 大数据2501 的班主任。下面把第16周的全部课表列出来（周一至周"
+        },
+        {
+          "name": "无JS/控制台错误",
+          "ok": true,
+          "detail": ""
+        }
+      ]
     },
     {
       "round": 4,
+      "started_at": "2026-12-27T16:53:19.966Z",
+      "elapsed_ms": 3974,
+      "viewport": {
+        "width": 1454,
+        "height": 950
+      },
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "picks": {
+        "cls": "电商2501",
+        "teacher": "赵磊",
+        "room": "1号楼205",
+        "day": "周四",
+        "gate": "南院北门",
+        "faq": "专升本政策"
+      },
       "total": 27,
       "passed": 27,
       "failed": [],
-      "sample": "从南院北门到1号楼205怎么走"
+      "sample": "从南院北门到1号楼205怎么走",
+      "checks": [
+        {
+          "name": "品牌=校园助手",
+          "ok": true,
+          "detail": "校园助手"
+        },
+        {
+          "name": "欢迎语介绍多能力",
+          "ok": true,
+          "detail": "你好，我是校园助手（信息工程系（示例））。查课只是我的一项本"
+        },
+        {
+          "name": "7个页签含问答库",
+          "ok": true,
+          "detail": "today,week,nav,place,guide,qa,data"
+        },
+        {
+          "name": "无旧名称残留",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "4张室内图加载成功",
+          "ok": true,
+          "detail": "[[\"assetLab\",true],[\"assetClassroom\",true],[\"assetLive\",true],[\"assetCorridor\",true]]"
+        },
+        {
+          "name": "机房视频使用内部托管地址",
+          "ok": true,
+          "detail": "PDGxcCAybnZe"
+        },
+        {
+          "name": "班主任身份→整周全课表",
+          "ok": true,
+          "detail": "role"
+        },
+        {
+          "name": "追问上下文:我们班当天",
+          "ok": true,
+          "detail": "按之前记住的班级「电商2501」回答；换班直接说班名即可。\n电商2501 · 周四 · 第16周 共"
+        },
+        {
+          "name": "班级整周直接问",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教师一周课表",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教室一周课表",
+          "ok": true,
+          "detail": "room"
+        },
+        {
+          "name": "空教室按日统计",
+          "ok": true,
+          "detail": "free"
+        },
+        {
+          "name": "本周调停课",
+          "ok": true,
+          "detail": "notices"
+        },
+        {
+          "name": "校门→教室步行路线",
+          "ok": true,
+          "detail": "location/1号楼 205 的位置与走法：\n所在楼栋 1号楼 \n楼层 2层（门牌 205，以"
+        },
+        {
+          "name": "快递超市位置+路线",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "5号公寓位置",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "楼栋旁边是什么→位置回答",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "教室在几楼",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "日常办事/FAQ轮换",
+          "ok": true,
+          "detail": "专升本 \n专升本报名时间、资格和考试科目以河北省教育考试院及学院教务处当年通知为"
+        },
+        {
+          "name": "隐私电话不泄露",
+          "ok": true,
+          "detail": "联系方式说明 \n助手不保存、也不提供班主任、辅导员、学生或家长的私人电话，避免隐"
+        },
+        {
+          "name": "教学周查询",
+          "ok": true,
+          "detail": "datetime/时间与教学周信息：\n今天 2026年12月27日 · 星期日"
+        },
+        {
+          "name": "问答库≥2000条",
+          "ok": true,
+          "detail": "2623"
+        },
+        {
+          "name": "CSV可生成",
+          "ok": true,
+          "detail": "\"﻿分类,问题,回答\\r\\n\\\"整周课表\\\",\\\"人\""
+        },
+        {
+          "name": "问答库页签渲染",
+          "ok": true,
+          "detail": "共 2623 条 · 可直接搜索 / 导出 CSV · 按当前课表实时生成 / items=80"
+        },
+        {
+          "name": "问答库搜索\"请假\"",
+          "ok": true,
+          "detail": "results=22"
+        },
+        {
+          "name": "聊天框真实发送并回答",
+          "ok": true,
+          "detail": "1号楼 205 的位置与走法：\n\n所在楼栋\n1号楼\n楼层\n2层（门牌 205，以"
+        },
+        {
+          "name": "无JS/控制台错误",
+          "ok": true,
+          "detail": ""
+        }
+      ]
     },
     {
       "round": 5,
+      "started_at": "2026-12-27T16:53:23.950Z",
+      "elapsed_ms": 5109,
+      "viewport": {
+        "width": 1518,
+        "height": 950
+      },
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "picks": {
+        "cls": "人工智能2501",
+        "teacher": "陈静",
+        "room": "1号楼302",
+        "day": "周五",
+        "gate": "北院南门",
+        "faq": "怎么导入课表"
+      },
       "total": 29,
       "passed": 29,
       "failed": [],
-      "sample": "我是人工智能2501班班主任，看全部课表"
+      "sample": "我是人工智能2501班班主任，看全部课表",
+      "checks": [
+        {
+          "name": "品牌=校园助手",
+          "ok": true,
+          "detail": "校园助手"
+        },
+        {
+          "name": "欢迎语介绍多能力",
+          "ok": true,
+          "detail": "你好，我是校园助手（信息工程系（示例））。查课只是我的一项本"
+        },
+        {
+          "name": "7个页签含问答库",
+          "ok": true,
+          "detail": "today,week,nav,place,guide,qa,data"
+        },
+        {
+          "name": "无旧名称残留",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "4张室内图加载成功",
+          "ok": true,
+          "detail": "[[\"assetLab\",true],[\"assetClassroom\",true],[\"assetLive\",true],[\"assetCorridor\",true]]"
+        },
+        {
+          "name": "机房视频使用内部托管地址",
+          "ok": true,
+          "detail": "PDGxcCAybnZe"
+        },
+        {
+          "name": "班主任身份→整周全课表",
+          "ok": true,
+          "detail": "role"
+        },
+        {
+          "name": "追问上下文:我们班当天",
+          "ok": true,
+          "detail": "按之前记住的班级「人工智能2501」回答；换班直接说班名即可。\n人工智能2501 · 周五 · 第1"
+        },
+        {
+          "name": "班级整周直接问",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教师一周课表",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教室一周课表",
+          "ok": true,
+          "detail": "room"
+        },
+        {
+          "name": "空教室按日统计",
+          "ok": true,
+          "detail": "free"
+        },
+        {
+          "name": "本周调停课",
+          "ok": true,
+          "detail": "notices"
+        },
+        {
+          "name": "校门→教室步行路线",
+          "ok": true,
+          "detail": "location/1号楼 302 的位置与走法：\n所在楼栋 1号楼 \n楼层 3层（门牌 302，以"
+        },
+        {
+          "name": "快递超市位置+路线",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "5号公寓位置",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "楼栋旁边是什么→位置回答",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "教室在几楼",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "日常办事/FAQ轮换",
+          "ok": true,
+          "detail": "导入真实课表（4 步）： \n点右侧「数据管理」；\n点「选择课程文件」选教务导出的"
+        },
+        {
+          "name": "隐私电话不泄露",
+          "ok": true,
+          "detail": "联系方式说明 \n助手不保存、也不提供班主任、辅导员、学生或家长的私人电话，避免隐"
+        },
+        {
+          "name": "教学周查询",
+          "ok": true,
+          "detail": "datetime/时间与教学周信息：\n今天 2026年12月27日 · 星期日"
+        },
+        {
+          "name": "问答库≥2000条",
+          "ok": true,
+          "detail": "2623"
+        },
+        {
+          "name": "CSV可生成",
+          "ok": true,
+          "detail": "\"﻿分类,问题,回答\\r\\n\\\"整周课表\\\",\\\"人\""
+        },
+        {
+          "name": "问答库页签渲染",
+          "ok": true,
+          "detail": "共 2623 条 · 可直接搜索 / 导出 CSV · 按当前课表实时生成 / items=80"
+        },
+        {
+          "name": "问答库搜索\"请假\"",
+          "ok": true,
+          "detail": "results=22"
+        },
+        {
+          "name": "周课表页签有数据",
+          "ok": true,
+          "detail": "len=348,options=4"
+        },
+        {
+          "name": "3D导航页签画布可见",
+          "ok": true,
+          "detail": "[539,640,539,640]"
+        },
+        {
+          "name": "聊天框真实发送并回答",
+          "ok": true,
+          "detail": "已记住：您是 人工智能2501 的班主任。下面把第16周的全部课表列出来（周一至"
+        },
+        {
+          "name": "无JS/控制台错误",
+          "ok": true,
+          "detail": ""
+        }
+      ]
     },
     {
       "round": 6,
+      "started_at": "2026-12-27T16:53:29.068Z",
+      "elapsed_ms": 3923,
+      "viewport": {
+        "width": 1573,
+        "height": 970
+      },
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "picks": {
+        "cls": "人工智能2502",
+        "teacher": "刘洋",
+        "room": "2号楼201",
+        "day": "周六",
+        "gate": "南院北门",
+        "faq": "怎么分享给新老师"
+      },
       "total": 27,
       "passed": 27,
       "failed": [],
-      "sample": "从南院北门到2号楼201怎么走"
+      "sample": "从南院北门到2号楼201怎么走",
+      "checks": [
+        {
+          "name": "品牌=校园助手",
+          "ok": true,
+          "detail": "校园助手"
+        },
+        {
+          "name": "欢迎语介绍多能力",
+          "ok": true,
+          "detail": "你好，我是校园助手（信息工程系（示例））。查课只是我的一项本"
+        },
+        {
+          "name": "7个页签含问答库",
+          "ok": true,
+          "detail": "today,week,nav,place,guide,qa,data"
+        },
+        {
+          "name": "无旧名称残留",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "4张室内图加载成功",
+          "ok": true,
+          "detail": "[[\"assetLab\",true],[\"assetClassroom\",true],[\"assetLive\",true],[\"assetCorridor\",true]]"
+        },
+        {
+          "name": "机房视频使用内部托管地址",
+          "ok": true,
+          "detail": "PDGxcCAybnZe"
+        },
+        {
+          "name": "班主任身份→整周全课表",
+          "ok": true,
+          "detail": "role"
+        },
+        {
+          "name": "追问上下文:我们班当天",
+          "ok": true,
+          "detail": "按之前记住的班级「人工智能2502」回答；换班直接说班名即可。\n人工智能2502 · 周六 · 第1"
+        },
+        {
+          "name": "班级整周直接问",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教师一周课表",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教室一周课表",
+          "ok": true,
+          "detail": "room"
+        },
+        {
+          "name": "空教室按日统计",
+          "ok": true,
+          "detail": "free"
+        },
+        {
+          "name": "本周调停课",
+          "ok": true,
+          "detail": "notices"
+        },
+        {
+          "name": "校门→教室步行路线",
+          "ok": true,
+          "detail": "location/2号楼 201 的位置与走法：\n所在楼栋 2号楼 \n楼层 2层（门牌 201，以"
+        },
+        {
+          "name": "快递超市位置+路线",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "5号公寓位置",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "楼栋旁边是什么→位置回答",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "教室在几楼",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "日常办事/FAQ轮换",
+          "ok": true,
+          "detail": "把当前网页链接直接转发给老师/同学就行。这个应用已设为「任何人可打开」，对方不用"
+        },
+        {
+          "name": "隐私电话不泄露",
+          "ok": true,
+          "detail": "联系方式说明 \n助手不保存、也不提供班主任、辅导员、学生或家长的私人电话，避免隐"
+        },
+        {
+          "name": "教学周查询",
+          "ok": true,
+          "detail": "datetime/时间与教学周信息：\n今天 2026年12月27日 · 星期日"
+        },
+        {
+          "name": "问答库≥2000条",
+          "ok": true,
+          "detail": "2623"
+        },
+        {
+          "name": "CSV可生成",
+          "ok": true,
+          "detail": "\"﻿分类,问题,回答\\r\\n\\\"整周课表\\\",\\\"人\""
+        },
+        {
+          "name": "问答库页签渲染",
+          "ok": true,
+          "detail": "共 2623 条 · 可直接搜索 / 导出 CSV · 按当前课表实时生成 / items=80"
+        },
+        {
+          "name": "问答库搜索\"请假\"",
+          "ok": true,
+          "detail": "results=22"
+        },
+        {
+          "name": "聊天框真实发送并回答",
+          "ok": true,
+          "detail": "2号楼 201 的位置与走法：\n\n所在楼栋\n2号楼\n楼层\n2层（门牌 201，以"
+        },
+        {
+          "name": "无JS/控制台错误",
+          "ok": true,
+          "detail": ""
+        }
+      ]
     },
     {
       "round": 7,
+      "started_at": "2026-12-27T16:53:33.003Z",
+      "elapsed_ms": 4953,
+      "viewport": {
+        "width": 1440,
+        "height": 950
+      },
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "picks": {
+        "cls": "大数据2501",
+        "teacher": "孙悦",
+        "room": "实训楼201",
+        "day": "周日",
+        "gate": "北院南门",
+        "faq": "怎么用3D导航"
+      },
       "total": 29,
       "passed": 29,
       "failed": [],
-      "sample": "我是大数据2501班班主任，看全部课表"
+      "sample": "我是大数据2501班班主任，看全部课表",
+      "checks": [
+        {
+          "name": "品牌=校园助手",
+          "ok": true,
+          "detail": "校园助手"
+        },
+        {
+          "name": "欢迎语介绍多能力",
+          "ok": true,
+          "detail": "你好，我是校园助手（信息工程系（示例））。查课只是我的一项本"
+        },
+        {
+          "name": "7个页签含问答库",
+          "ok": true,
+          "detail": "today,week,nav,place,guide,qa,data"
+        },
+        {
+          "name": "无旧名称残留",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "4张室内图加载成功",
+          "ok": true,
+          "detail": "[[\"assetLab\",true],[\"assetClassroom\",true],[\"assetLive\",true],[\"assetCorridor\",true]]"
+        },
+        {
+          "name": "机房视频使用内部托管地址",
+          "ok": true,
+          "detail": "PDGxcCAybnZe"
+        },
+        {
+          "name": "班主任身份→整周全课表",
+          "ok": true,
+          "detail": "role"
+        },
+        {
+          "name": "追问上下文:我们班当天",
+          "ok": true,
+          "detail": "按之前记住的班级「大数据2501」回答；换班直接说班名即可。\n大数据2501 · 周日 · 第16周"
+        },
+        {
+          "name": "班级整周直接问",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教师一周课表",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教室一周课表",
+          "ok": true,
+          "detail": "room"
+        },
+        {
+          "name": "空教室按日统计",
+          "ok": true,
+          "detail": "free"
+        },
+        {
+          "name": "本周调停课",
+          "ok": true,
+          "detail": "notices"
+        },
+        {
+          "name": "校门→教室步行路线",
+          "ok": true,
+          "detail": "location/实训楼（图书馆） 201 的位置与走法：\n所在楼栋 实训楼（图书馆） \n楼层 2"
+        },
+        {
+          "name": "快递超市位置+路线",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "5号公寓位置",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "楼栋旁边是什么→位置回答",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "教室在几楼",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "日常办事/FAQ轮换",
+          "ok": true,
+          "detail": "3D 校园导航用法： \n点右侧「3D 导航」，地图可以拖动、用 ＋/－ 缩放；\n"
+        },
+        {
+          "name": "隐私电话不泄露",
+          "ok": true,
+          "detail": "联系方式说明 \n助手不保存、也不提供班主任、辅导员、学生或家长的私人电话，避免隐"
+        },
+        {
+          "name": "教学周查询",
+          "ok": true,
+          "detail": "datetime/时间与教学周信息：\n今天 2026年12月27日 · 星期日"
+        },
+        {
+          "name": "问答库≥2000条",
+          "ok": true,
+          "detail": "2623"
+        },
+        {
+          "name": "CSV可生成",
+          "ok": true,
+          "detail": "\"﻿分类,问题,回答\\r\\n\\\"整周课表\\\",\\\"人\""
+        },
+        {
+          "name": "问答库页签渲染",
+          "ok": true,
+          "detail": "共 2623 条 · 可直接搜索 / 导出 CSV · 按当前课表实时生成 / items=80"
+        },
+        {
+          "name": "问答库搜索\"请假\"",
+          "ok": true,
+          "detail": "results=22"
+        },
+        {
+          "name": "周课表页签有数据",
+          "ok": true,
+          "detail": "len=348,options=4"
+        },
+        {
+          "name": "3D导航页签画布可见",
+          "ok": true,
+          "detail": "[539,640,539,640]"
+        },
+        {
+          "name": "聊天框真实发送并回答",
+          "ok": true,
+          "detail": "已记住：您是 大数据2501 的班主任。下面把第16周的全部课表列出来（周一至周"
+        },
+        {
+          "name": "无JS/控制台错误",
+          "ok": true,
+          "detail": ""
+        }
+      ]
     },
     {
       "round": 8,
+      "started_at": "2026-12-27T16:53:37.964Z",
+      "elapsed_ms": 3943,
+      "viewport": {
+        "width": 1509,
+        "height": 970
+      },
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "picks": {
+        "cls": "电商2501",
+        "teacher": "周航",
+        "room": "实训楼203",
+        "day": "周一",
+        "gate": "南院北门",
+        "faq": "宿舍报修怎么办"
+      },
       "total": 27,
       "passed": 27,
       "failed": [],
-      "sample": "从南院北门到实训楼203怎么走"
+      "sample": "从南院北门到实训楼203怎么走",
+      "checks": [
+        {
+          "name": "品牌=校园助手",
+          "ok": true,
+          "detail": "校园助手"
+        },
+        {
+          "name": "欢迎语介绍多能力",
+          "ok": true,
+          "detail": "你好，我是校园助手（信息工程系（示例））。查课只是我的一项本"
+        },
+        {
+          "name": "7个页签含问答库",
+          "ok": true,
+          "detail": "today,week,nav,place,guide,qa,data"
+        },
+        {
+          "name": "无旧名称残留",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "4张室内图加载成功",
+          "ok": true,
+          "detail": "[[\"assetLab\",true],[\"assetClassroom\",true],[\"assetLive\",true],[\"assetCorridor\",true]]"
+        },
+        {
+          "name": "机房视频使用内部托管地址",
+          "ok": true,
+          "detail": "PDGxcCAybnZe"
+        },
+        {
+          "name": "班主任身份→整周全课表",
+          "ok": true,
+          "detail": "role"
+        },
+        {
+          "name": "追问上下文:我们班当天",
+          "ok": true,
+          "detail": "按之前记住的班级「电商2501」回答；换班直接说班名即可。\n电商2501 · 周一 · 第16周 共"
+        },
+        {
+          "name": "班级整周直接问",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教师一周课表",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教室一周课表",
+          "ok": true,
+          "detail": "room"
+        },
+        {
+          "name": "空教室按日统计",
+          "ok": true,
+          "detail": "free"
+        },
+        {
+          "name": "本周调停课",
+          "ok": true,
+          "detail": "notices"
+        },
+        {
+          "name": "校门→教室步行路线",
+          "ok": true,
+          "detail": "location/实训楼（图书馆） 203 的位置与走法：\n所在楼栋 实训楼（图书馆） \n楼层 2"
+        },
+        {
+          "name": "快递超市位置+路线",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "5号公寓位置",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "楼栋旁边是什么→位置回答",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "教室在几楼",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "日常办事/FAQ轮换",
+          "ok": true,
+          "detail": "宿舍事务 \n宿舍水电或设施问题向宿管/后勤报修；晚归、门禁、查寝和调宿按学院学生"
+        },
+        {
+          "name": "隐私电话不泄露",
+          "ok": true,
+          "detail": "联系方式说明 \n助手不保存、也不提供班主任、辅导员、学生或家长的私人电话，避免隐"
+        },
+        {
+          "name": "教学周查询",
+          "ok": true,
+          "detail": "datetime/时间与教学周信息：\n今天 2026年12月27日 · 星期日"
+        },
+        {
+          "name": "问答库≥2000条",
+          "ok": true,
+          "detail": "2623"
+        },
+        {
+          "name": "CSV可生成",
+          "ok": true,
+          "detail": "\"﻿分类,问题,回答\\r\\n\\\"整周课表\\\",\\\"人\""
+        },
+        {
+          "name": "问答库页签渲染",
+          "ok": true,
+          "detail": "共 2623 条 · 可直接搜索 / 导出 CSV · 按当前课表实时生成 / items=80"
+        },
+        {
+          "name": "问答库搜索\"请假\"",
+          "ok": true,
+          "detail": "results=22"
+        },
+        {
+          "name": "聊天框真实发送并回答",
+          "ok": true,
+          "detail": "实训楼（图书馆） 203 的位置与走法：\n\n所在楼栋\n实训楼（图书馆）\n楼层\n2"
+        },
+        {
+          "name": "无JS/控制台错误",
+          "ok": true,
+          "detail": ""
+        }
+      ]
     },
     {
       "round": 9,
+      "started_at": "2026-12-27T16:53:41.914Z",
+      "elapsed_ms": 4991,
+      "viewport": {
+        "width": 1574,
+        "height": 950
+      },
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "picks": {
+        "cls": "人工智能2501",
+        "teacher": "李强",
+        "room": "实训楼305",
+        "day": "周二",
+        "gate": "北院南门",
+        "faq": "校园助手怎么用"
+      },
       "total": 29,
       "passed": 29,
       "failed": [],
-      "sample": "我是人工智能2501班班主任，看全部课表"
+      "sample": "我是人工智能2501班班主任，看全部课表",
+      "checks": [
+        {
+          "name": "品牌=校园助手",
+          "ok": true,
+          "detail": "校园助手"
+        },
+        {
+          "name": "欢迎语介绍多能力",
+          "ok": true,
+          "detail": "你好，我是校园助手（信息工程系（示例））。查课只是我的一项本"
+        },
+        {
+          "name": "7个页签含问答库",
+          "ok": true,
+          "detail": "today,week,nav,place,guide,qa,data"
+        },
+        {
+          "name": "无旧名称残留",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "4张室内图加载成功",
+          "ok": true,
+          "detail": "[[\"assetLab\",true],[\"assetClassroom\",true],[\"assetLive\",true],[\"assetCorridor\",true]]"
+        },
+        {
+          "name": "机房视频使用内部托管地址",
+          "ok": true,
+          "detail": "PDGxcCAybnZe"
+        },
+        {
+          "name": "班主任身份→整周全课表",
+          "ok": true,
+          "detail": "role"
+        },
+        {
+          "name": "追问上下文:我们班当天",
+          "ok": true,
+          "detail": "按之前记住的班级「人工智能2501」回答；换班直接说班名即可。\n人工智能2501 · 周二 · 第1"
+        },
+        {
+          "name": "班级整周直接问",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教师一周课表",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教室一周课表",
+          "ok": true,
+          "detail": "room"
+        },
+        {
+          "name": "空教室按日统计",
+          "ok": true,
+          "detail": "free"
+        },
+        {
+          "name": "本周调停课",
+          "ok": true,
+          "detail": "notices"
+        },
+        {
+          "name": "校门→教室步行路线",
+          "ok": true,
+          "detail": "location/实训楼（图书馆） 305 的位置与走法：\n所在楼栋 实训楼（图书馆） \n楼层 3"
+        },
+        {
+          "name": "快递超市位置+路线",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "5号公寓位置",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "楼栋旁边是什么→位置回答",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "教室在几楼",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "日常办事/FAQ轮换",
+          "ok": true,
+          "detail": "直接用大白话问就行，比如：\n课表 ：人工智能2501班全部课表 / 张敏老师一周"
+        },
+        {
+          "name": "隐私电话不泄露",
+          "ok": true,
+          "detail": "联系方式说明 \n助手不保存、也不提供班主任、辅导员、学生或家长的私人电话，避免隐"
+        },
+        {
+          "name": "教学周查询",
+          "ok": true,
+          "detail": "datetime/时间与教学周信息：\n今天 2026年12月27日 · 星期日"
+        },
+        {
+          "name": "问答库≥2000条",
+          "ok": true,
+          "detail": "2623"
+        },
+        {
+          "name": "CSV可生成",
+          "ok": true,
+          "detail": "\"﻿分类,问题,回答\\r\\n\\\"整周课表\\\",\\\"人\""
+        },
+        {
+          "name": "问答库页签渲染",
+          "ok": true,
+          "detail": "共 2623 条 · 可直接搜索 / 导出 CSV · 按当前课表实时生成 / items=80"
+        },
+        {
+          "name": "问答库搜索\"请假\"",
+          "ok": true,
+          "detail": "results=22"
+        },
+        {
+          "name": "周课表页签有数据",
+          "ok": true,
+          "detail": "len=348,options=4"
+        },
+        {
+          "name": "3D导航页签画布可见",
+          "ok": true,
+          "detail": "[539,640,539,640]"
+        },
+        {
+          "name": "聊天框真实发送并回答",
+          "ok": true,
+          "detail": "已记住：您是 人工智能2501 的班主任。下面把第16周的全部课表列出来（周一至"
+        },
+        {
+          "name": "无JS/控制台错误",
+          "ok": true,
+          "detail": ""
+        }
+      ]
     },
     {
       "round": 10,
+      "started_at": "2026-12-27T16:53:46.914Z",
+      "elapsed_ms": 3859,
+      "viewport": {
+        "width": 1453,
+        "height": 970
+      },
+      "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/146.0.0.0 Safari/537.36",
+      "picks": {
+        "cls": "人工智能2502",
+        "teacher": "张敏",
+        "room": "实训楼306",
+        "day": "周三",
+        "gate": "南院北门",
+        "faq": "请假怎么办理"
+      },
       "total": 27,
       "passed": 27,
       "failed": [],
-      "sample": "从南院北门到实训楼306怎么走"
+      "sample": "从南院北门到实训楼306怎么走",
+      "checks": [
+        {
+          "name": "品牌=校园助手",
+          "ok": true,
+          "detail": "校园助手"
+        },
+        {
+          "name": "欢迎语介绍多能力",
+          "ok": true,
+          "detail": "你好，我是校园助手（信息工程系（示例））。查课只是我的一项本"
+        },
+        {
+          "name": "7个页签含问答库",
+          "ok": true,
+          "detail": "today,week,nav,place,guide,qa,data"
+        },
+        {
+          "name": "无旧名称残留",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "4张室内图加载成功",
+          "ok": true,
+          "detail": "[[\"assetLab\",true],[\"assetClassroom\",true],[\"assetLive\",true],[\"assetCorridor\",true]]"
+        },
+        {
+          "name": "机房视频使用内部托管地址",
+          "ok": true,
+          "detail": "PDGxcCAybnZe"
+        },
+        {
+          "name": "班主任身份→整周全课表",
+          "ok": true,
+          "detail": "role"
+        },
+        {
+          "name": "追问上下文:我们班当天",
+          "ok": true,
+          "detail": "按之前记住的班级「人工智能2502」回答；换班直接说班名即可。\n人工智能2502 · 周三 · 第1"
+        },
+        {
+          "name": "班级整周直接问",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教师一周课表",
+          "ok": true,
+          "detail": "schedule"
+        },
+        {
+          "name": "教室一周课表",
+          "ok": true,
+          "detail": "room"
+        },
+        {
+          "name": "空教室按日统计",
+          "ok": true,
+          "detail": "free"
+        },
+        {
+          "name": "本周调停课",
+          "ok": true,
+          "detail": "notices"
+        },
+        {
+          "name": "校门→教室步行路线",
+          "ok": true,
+          "detail": "location/实训楼（图书馆） 306 的位置与走法：\n所在楼栋 实训楼（图书馆） \n楼层 3"
+        },
+        {
+          "name": "快递超市位置+路线",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "5号公寓位置",
+          "ok": true,
+          "detail": "place"
+        },
+        {
+          "name": "楼栋旁边是什么→位置回答",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "教室在几楼",
+          "ok": true,
+          "detail": "location"
+        },
+        {
+          "name": "日常办事/FAQ轮换",
+          "ok": true,
+          "detail": "请假办理 \n助手不能代办请假审批。一般流程是：① 先向班主任/辅导员说明情况；②"
+        },
+        {
+          "name": "隐私电话不泄露",
+          "ok": true,
+          "detail": "联系方式说明 \n助手不保存、也不提供班主任、辅导员、学生或家长的私人电话，避免隐"
+        },
+        {
+          "name": "教学周查询",
+          "ok": true,
+          "detail": "datetime/时间与教学周信息：\n今天 2026年12月27日 · 星期日"
+        },
+        {
+          "name": "问答库≥2000条",
+          "ok": true,
+          "detail": "2623"
+        },
+        {
+          "name": "CSV可生成",
+          "ok": true,
+          "detail": "\"﻿分类,问题,回答\\r\\n\\\"整周课表\\\",\\\"人\""
+        },
+        {
+          "name": "问答库页签渲染",
+          "ok": true,
+          "detail": "共 2623 条 · 可直接搜索 / 导出 CSV · 按当前课表实时生成 / items=80"
+        },
+        {
+          "name": "问答库搜索\"请假\"",
+          "ok": true,
+          "detail": "results=22"
+        },
+        {
+          "name": "聊天框真实发送并回答",
+          "ok": true,
+          "detail": "实训楼（图书馆） 306 的位置与走法：\n\n所在楼栋\n实训楼（图书馆）\n楼层\n3"
+        },
+        {
+          "name": "无JS/控制台错误",
+          "ok": true,
+          "detail": ""
+        }
+      ]
     }
   ]
 }
